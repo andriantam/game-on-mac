@@ -1,0 +1,25 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+._*
+
+# Swift / Xcode / Build outputs
+.build/
+.swiftpm/
+build/
+DerivedData/
+*.xcodeproj
+*.xcworkspace
+
+# Compiled Windows DLLs, shims, and macOS proxy dylib (rebuilt via scripts/bundle_app.sh)
+Resources/
+
+# Runtime caches, logs, and Wine/Steam data (never commit proprietary games or bottles)
+*.dxvk-cache
+*.log
+*.shm
+Bottles/
+drive_c/
+SteamSetup.exe
+appmanifest_*.acf
